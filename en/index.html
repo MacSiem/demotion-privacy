@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy — DeMotion</title>
+    <link rel="canonical" href="https://macsiem.github.io/demotion-privacy/en/">
     <link rel="alternate" hreflang="de" href="https://macsiem.github.io/demotion-privacy/de/">
     <link rel="alternate" hreflang="en" href="https://macsiem.github.io/demotion-privacy/en/">
     <link rel="alternate" hreflang="es" href="https://macsiem.github.io/demotion-privacy/es/">
@@ -51,9 +52,9 @@
     </div>
 
 <h1>Privacy Policy — DeMotion</h1>
-<p>Last updated: 22 November 2026. This policy concerns DeMotion for iOS. The controller is Maciej Siemiński; contact <a href="mailto:mail@macsiem.dev">mail@macsiem.dev</a>.</p>
+<p>Last updated: 6 December 2026. This policy concerns DeMotion for iOS. The controller is Maciej Siemiński; contact <a href="mailto:mail@macsiem.dev">mail@macsiem.dev</a>.</p>
 <h2>Photos and local data</h2>
-<p>DeMotion converts Live Photos on your device using PhotoKit. It creates a replacement still image and requests deletion of the original in the same PhotoKit transaction; the replacement is a new asset. Apple Photos and iCloud may synchronize or retain items according to your system settings. DeMotion does not upload photo content to its servers. App preferences and conversion history are stored on the device.</p>
+<p>DeMotion converts Live Photos on your device using PhotoKit. If you select photos in DeMotion, the app requests permission to replace the originals with new still photos. Once you confirm in Apple Photos, the originals move to Recently Deleted. If you share Live Photos from Apple Photos, DeMotion saves still copies after confirmation and leaves the originals in the library. Apple Photos and iCloud may synchronize or retain items according to your system settings. DeMotion does not upload photo content to its servers. App preferences and conversion history are stored on the device.</p>
 <h2>Optional update notifications</h2>
 <p>Update notifications are off until you choose to enable them and allow notifications in iOS. To deliver updates, our Cloudflare Workers service stores a random installation device ID, a hash of an ownership token, an Expo push token, platform, app version and build, locale, release channel and the selected updates category in Workers KV and Durable Objects. The update registration does not include your purchase status. Expo and Apple Push Notification service (APNs) deliver messages. To issue the Expo push token, the app sends Expo the APNs device token, a random device identifier created by the notification library, the app’s bundle identifier and the project ID. Disabling updates requests removal of the registration; if offline, the app retries on a subsequent foreground launch with connectivity. You can also control notification permission in iOS Settings. Uninstalling the app may not immediately remove a server registration; contact us to request deletion. The ownership hash is retained separately after disabling updates.</p>
 <h2>Version information</h2>
@@ -73,7 +74,10 @@
 <p>Depending on applicable law, you may request access, correction, deletion, restriction, portability or object to processing. You may complain to your data protection authority; in Poland this is the President of the Personal Data Protection Office (UODO). Contact <a href="mailto:mail@macsiem.dev">mail@macsiem.dev</a>. We may need information to locate a record or verify a request. You can manage photo, notification and tracking permissions in iOS Settings.</p>
 <h2>Contact and changes</h2>
 <p>If you contact us, we process the information you send to answer your request; optional diagnostic details are included only if you choose them. We may update this policy and will publish the updated date here.</p>
-<footer>© 2026 Maciej Siemiński · <a href="mailto:mail@macsiem.dev">mail@macsiem.dev</a> · <a href="https://macsiem.github.io/demotion-privacy/">macsiem.github.io/demotion-privacy/</a></footer>
+<h2 id="support">DeMotion support</h2>
+<p>To save a still copy, select a Live Photo in Apple Photos, tap Share and select DeMotion. If prompted, open DeMotion and confirm. For help, use the contact email above and include your DeMotion and iOS versions.</p>
+<p><a href="https://macsiem.dev/demotion/">DeMotion on MacSiem.dev</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use (Apple Standard EULA)</a></p>
+<footer>© 2026 Maciej Siemiński · <a href="mailto:mail@macsiem.dev">mail@macsiem.dev</a> · <a href="https://macsiem.github.io/demotion-privacy/">macsiem.github.io/demotion-privacy/</a> · <a href="https://github.com/MacSiem/demotion-privacy">GitHub</a></footer>
 </div>
 </body>
 </html>
